@@ -1,0 +1,210 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#0e0e10">
+  <title>Karthik E — Full-Stack Developer &amp; Data Analyst</title>
+  <meta name="description" content="Explore Karthik E’s work in full-stack development, machine learning and data analytics, from a wellness tracker to social media account detection.">
+  <link rel="icon" href="/k.svg" type="image/svg+xml">
+  <link rel="preload" href="/portrait.webp" as="image" fetchpriority="high">
+  <link rel="stylesheet" href="/src/style.css">
+  <script>
+    const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches || new URLSearchParams(location.search).get('motion') === 'reduce'
+    document.documentElement.classList.add(reduce ? 'reduced' : 'preparing')
+  </script>
+  <script type="module" src="/src/main.js"></script>
+</head>
+<body>
+  <a class="skip" href="#projects">Skip to projects</a>
+  <svg class="definitions" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <defs>
+      <symbol id="up-right" viewBox="0 0 24 24"><path d="M5 19 19 5M5 5h14v14"/></symbol>
+      <symbol id="down" viewBox="0 0 24 24"><path d="M12 3v18m-7-7 7 7 7-7"/></symbol>
+      <symbol id="download" viewBox="0 0 24 24"><path d="M12 2v13m-5-5 5 5 5-5M4 15v5h16v-5"/></symbol>
+      <symbol id="replay" viewBox="0 0 24 24"><path d="M3.5 10a8.5 8.5 0 1 1 .5 6m-.5-12v6h6"/></symbol>
+      <symbol id="linkedin" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" fill-rule="evenodd" d="M3 1.5h18A1.5 1.5 0 0 1 22.5 3v18a1.5 1.5 0 0 1-1.5 1.5H3A1.5 1.5 0 0 1 1.5 21V3A1.5 1.5 0 0 1 3 1.5ZM5 9h3v10H5zm1.5-4.8a1.8 1.8 0 1 0 0 3.6 1.8 1.8 0 0 0 0-3.6ZM10 9h2.9v1.4c.4-.8 1.5-1.7 3-1.7 3.2 0 3.8 2.1 3.8 4.8V19h-3.1v-4.9c0-1.2 0-2.7-1.7-2.7s-1.9 1.3-1.9 2.6v5h-3Z"/></symbol>
+      <symbol id="github" viewBox="0 0 24 24"><path stroke="none" fill="currentColor" d="M12 .7a11.6 11.6 0 0 0-3.67 22.61c.58.1.8-.25.8-.56v-2.16c-3.25.7-3.93-1.37-3.93-1.37-.53-1.35-1.3-1.7-1.3-1.7-1.05-.73.08-.71.08-.71 1.17.08 1.8 1.2 1.8 1.2 1.04 1.79 2.73 1.27 3.4.97.1-.75.4-1.27.74-1.56-2.59-.29-5.31-1.3-5.31-5.77 0-1.27.45-2.32 1.2-3.14-.12-.3-.52-1.49.12-3.09 0 0 .98-.31 3.2 1.2a11.15 11.15 0 0 1 5.84 0c2.23-1.51 3.2-1.2 3.2-1.2.64 1.6.24 2.79.12 3.09a4.52 4.52 0 0 1 1.2 3.14c0 4.48-2.72 5.47-5.32 5.76.42.36.8 1.07.8 2.16v3.18c0 .31.21.67.8.56A11.6 11.6 0 0 0 12 .7Z"/></symbol>
+      <symbol id="pointer" viewBox="0 0 24 26"><path d="M2 2.2Q1.8.6 3.2 1.5l18.3 13.1q1.3 1-.4 1.3l-9 1.1-6.1 7q-.9 1-1.1-.3Z"/></symbol>
+      <filter id="pencil" color-interpolation-filters="sRGB">
+        <feColorMatrix type="saturate" values="0" result="mono"/>
+        <feGaussianBlur in="mono" stdDeviation="3" result="soft"/>
+        <feComposite in="mono" in2="soft" operator="arithmetic" k2="4.5" k3="-3.6" k4="0.21" result="edges"/>
+        <feTurbulence type="fractalNoise" baseFrequency=".51 .18" numOctaves="3" result="paper"/>
+        <feBlend in="edges" in2="paper" mode="multiply"/>
+        <feComposite in2="SourceGraphic" operator="in"/>
+      </filter>
+    </defs>
+  </svg>
+  <main>
+    <section id="home" class="hero" aria-label="Introduction" data-stage>
+      <header class="site-header wide">
+        <a href="#home" class="brand" aria-label="Karthik E, home" data-layer><img src="/k.svg" alt="">Karthik E<span>.</span></a>
+        <nav aria-label="Main" id="nav">
+          <a href="#projects" data-layer>Projects</a>
+          <a href="#about" data-layer>About</a>
+          <a href="#journey" data-layer>Journey</a>
+          <a href="#contact" data-layer>Contact</a>
+        </nav>
+        <a href="/Karthik-E-Resume.pdf" download class="resume" aria-label="Download Resume" data-layer><span><span class="download-word">Download </span>Resume</span> <svg class="icon"><use href="#download"/></svg></a>
+        <button class="menu" aria-label="Toggle navigation" aria-controls="nav" aria-expanded="false"><span></span><span></span></button>
+      </header>
+
+      <div class="poster wide">
+        <div class="sign" aria-hidden="true" data-layer="sign"><div>PORTFOLIO</div></div>
+        <div class="portrait" data-layer="paint">
+          <svg class="orbit" viewBox="0 0 400 250" fill="none" aria-hidden="true">
+            <path pathLength="1" d="M50 193C-35 136 189 28 309 41C483 60 226 215 82 199C-51 184 118 59 278 37C332 30 373 42 372 64" />
+            <path pathLength="1" d="M362 91C362 122 235 194 124 202C24 209 17 178 48 147"/>
+            <path class="spark" d="M342 120Q346 136 359 138Q345 140 342 155Q338 140 325 138Q339 135 342 120M55 92Q58 102 67 104Q57 106 55 116Q53 106 44 104Q53 102 55 92"/>
+          </svg>
+          <img src="/portrait.webp" fetchpriority="high" alt="Illustrated portrait of Karthik E wearing sunglasses and a black T-shirt" width="1254" height="1254">
+          <canvas aria-hidden="true"></canvas>
+        </div>
+        <div class="intro">
+          <span class="hello" data-layer="type">Hi, I’m</span>
+          <h1 data-layer="type">Karthik E<span>.</span></h1>
+          <p class="role" data-layer="type">Full-Stack Developer &amp; Data Analyst</p>
+          <p class="summary" data-layer="type">I build web apps, train machine learning models and turn raw data into interactive dashboards.</p>
+          <div class="actions">
+            <a class="primary" href="#projects" data-layer>See projects <svg class="icon"><use href="#down"/></svg></a>
+            <a class="circle" href="https://github.com/karthikachari3" aria-label="GitHub profile" target="_blank" rel="noopener noreferrer" data-layer><svg class="icon"><use href="#github"/></svg></a>
+            <a class="circle" href="https://linkedin.com/in/karthik-e-711497369" aria-label="LinkedIn profile" target="_blank" rel="noopener noreferrer" data-layer><svg class="icon"><use href="#linkedin"/></svg></a>
+          </div>
+        </div>
+        <div class="highlights">
+          <p data-layer="type">From data to<br> working software<span>.</span></p>
+          <dl>
+            <div><dt data-layer="type">Projects built</dt><dd data-layer="number">03</dd></div>
+            <div><dt data-layer="type">Records analyzed</dt><dd data-layer="number">10K+</dd></div>
+            <div><dt data-layer="type">Model accuracy</dt><dd data-layer="number">90%</dd></div>
+          </dl>
+        </div>
+      </div>
+      <div class="utility wide">
+        <a href="#projects" data-layer><svg class="icon"><use href="#down"/></svg> Scroll to explore</a>
+        <button data-film aria-pressed="false" data-layer><kbd>F</kbd><span>Film mode</span></button>
+      </div>
+    </section>
+
+    <section id="projects" class="section wrap" data-stage>
+      <div class="section-title"><span data-layer="number">01</span><h2 data-layer="type">Projects<span>.</span></h2></div>
+      <div class="toolbar">
+        <div role="group" aria-label="Filter projects" class="filters">
+          <button data-filter="all" aria-pressed="true" data-layer>All</button>
+          <button data-filter="full-stack" aria-pressed="false" data-layer>Full-stack</button>
+          <button data-filter="machine learning" aria-pressed="false" data-layer>Machine learning</button>
+          <button data-filter="analytics" aria-pressed="false" data-layer>Analytics</button>
+        </div>
+        <label class="search" data-layer><svg class="icon" viewBox="0 0 24 24"><circle cx="10" cy="10" r="7"/><path d="m16 16 5 5"/></svg><input type="search" aria-label="Search projects" placeholder="Search projects" maxlength="100"></label>
+      </div>
+      <div class="project-grid"></div>
+      <div class="empty" hidden>No matching projects. <button>Clear filters</button></div>
+      <div role="status" class="sr-only" id="results"></div>
+    </section>
+
+    <section id="compare" class="wrap compare" data-stage aria-label="Interface comparison">
+      <div class="comparison-title">
+        <h2><span data-layer="type">From draft.</span> <span data-layer="type">To live.</span></h2>
+        <p>Exercise &amp; Wellness Tracker</p>
+      </div>
+      <div class="comparison" data-layer="large">
+        <div class="live-screen" aria-hidden="true"></div>
+        <div class="draft-screen" aria-hidden="true"></div>
+        <span class="draft tag" data-layer>Draft</span><span class="live tag" data-layer>Live</span>
+        <div class="divider" aria-hidden="true"><span><svg class="icon" viewBox="0 0 24 24"><path d="m8 7-5 5 5 5m8-10 5 5-5 5"/></svg></span></div>
+        <input type="range" min="0" max="100" value="45" aria-label="Compare draft and live wellness dashboard" aria-valuetext="45% draft, 55% live">
+      </div>
+    </section>
+
+    <section id="about" class="section wrap" data-stage>
+      <div class="section-title"><span data-layer="number">02</span><h2 data-layer="type">About<span>.</span></h2></div>
+      <div class="about-grid">
+        <div>
+          <p class="bio" data-layer="type">I studied Computer Science Engineering at RYMEC in Ballari. My work spans Python backends, machine learning and data visualization. At Rooman Technologies, I automated data preparation and built dashboards in Power BI and Tableau.</p>
+          <div class="skills" aria-label="Skills"></div>
+          <div class="skill-detail" role="status"></div>
+        </div>
+        <div class="process">
+          <h3 data-layer="type">From idea to live</h3>
+          <ol>
+            <li data-layer>Define the problem and the data it needs.</li>
+            <li data-layer>Clean and explore the data in Python.</li>
+            <li data-layer>Build and evaluate the model.</li>
+            <li data-layer>Serve predictions through a Flask API.</li>
+            <li data-layer>Visualize the results in a dashboard.</li>
+          </ol>
+        </div>
+        <blockquote data-layer="large"><span aria-hidden="true">“</span>Passionate about problem-solving and building real-world software applications.</blockquote>
+      </div>
+    </section>
+
+    <section id="journey" class="section wrap" data-stage>
+      <div class="section-title"><span data-layer="number">03</span><h2 data-layer="type">Journey<span>.</span></h2></div>
+      <div class="timeline">
+        <details open>
+          <summary><span data-layer>Feb – May 2026</span><h3 data-layer="type">Data Analytics Intern</h3></summary>
+          <div><strong>Rooman Technologies</strong>
+            <p>I analyzed more than 10,000 records to identify trends. I automated preprocessing with Pandas and NumPy, then built interactive Power BI and Tableau dashboards to communicate the findings.</p>
+          </div>
+        </details>
+        <details>
+          <summary><span data-layer>June 2026</span><h3 data-layer="type">B.E. in Computer Science Engineering</h3></summary>
+          <div><strong>RYMEC Engineering College, Ballari</strong><p>CGPA of 8.61</p></div>
+        </details>
+        <details>
+          <summary><span data-layer>2020 – 2022</span><h3 data-layer="type">School &amp; pre-university</h3></summary>
+          <div><ul><li>PUC · Sri Chaitanya PU College, Ballari · 2022 · 61.83%</li><li>SSLC · Vidyaniketan English Medium High School · 2020 · 87.68%</li></ul></div>
+        </details>
+        <details>
+          <summary><span data-layer>Training</span><h3 data-layer="type">Certifications &amp; workshops</h3></summary>
+          <div><ul><li>AI &amp; Data Analytics Internship · Rooman Technologies · 4 months</li><li>Full Stack Web Development Program · Participation certificate</li><li>MongoDB Certification · MongoDB University</li><li>UI/UX for Beginners · Great Learning</li><li>Basics of Computer Networking · Great Learning</li><li>IoT Workshop · RYMEC Engineering College</li></ul></div>
+        </details>
+        <details>
+          <summary><span data-layer>Achievements</span><h3 data-layer="type">Publication &amp; IEEE events</h3></summary>
+          <div><strong>IJCT International Journal</strong><p>“Identification of Algorithm from the Given Dataset Using AI/ML Technique”</p><p>I also participated in the IEEE Ideathon and Brain Battle events.</p></div>
+        </details>
+      </div>
+    </section>
+
+    <section id="contact" class="section wrap" data-stage>
+      <div class="section-title"><span data-layer="number">04</span><h2 data-layer="type">Contact<span>.</span></h2></div>
+      <div class="contact-grid">
+        <div class="contacts">
+          <a href="mailto:acharik992@gmail.com"><span data-layer>Email</span><strong data-layer="type">acharik992@gmail.com</strong><svg class="icon"><use href="#up-right"/></svg></a>
+          <a href="tel:9148132785"><span data-layer>Phone</span><strong data-layer="type">9148132785</strong><svg class="icon"><use href="#up-right"/></svg></a>
+          <a href="https://github.com/karthikachari3" target="_blank" rel="noopener noreferrer"><span data-layer>GitHub</span><strong data-layer="type">karthikachari3</strong><svg class="icon"><use href="#up-right"/></svg></a>
+          <a href="https://linkedin.com/in/karthik-e-711497369" target="_blank" rel="noopener noreferrer"><span data-layer>LinkedIn</span><strong data-layer="type">Karthik E</strong><svg class="icon"><use href="#up-right"/></svg></a>
+        </div>
+        <div class="replay-card" data-layer="large">
+          <div class="pointer-art" aria-hidden="true"><svg><use href="#pointer"/></svg><svg><use href="#pointer"/></svg><svg><use href="#pointer"/></svg></div>
+          <h3>Built live.</h3>
+          <button class="primary" data-replay data-layer>Replay build <svg class="icon"><use href="#replay"/></svg></button>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="wrap" data-stage>
+    <a class="brand" href="#home" data-layer><img src="/k.svg" alt="">Karthik E<span>.</span></a>
+    <a href="/Karthik-E-Resume.pdf" download data-layer>Download Resume <svg class="icon"><use href="#download"/></svg></a>
+    <a href="#home" data-layer>Back to top <svg class="icon"><use href="#down"/></svg></a>
+  </footer>
+  <div id="studio" aria-hidden="true"></div>
+  <aside class="hud" aria-label="Build progress">
+    <div class="team"><div class="agents-icon" aria-hidden="true"><svg><use href="#pointer"/></svg><svg><use href="#pointer"/></svg><svg><use href="#pointer"/></svg></div><span>18 agents</span></div>
+    <div class="meter"><span class="counter"></span><progress aria-label="Layers built" value="0" max="101"></progress></div>
+    <div class="status">Building</div>
+    <button class="hud-film" aria-pressed="false" aria-label="Start film mode">
+      <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+        <path class="play" d="M6 4 20 12 6 20Z" fill="currentColor"/>
+        <path class="stop" d="M8 5v14M16 5v14" stroke-width="4"/>
+      </svg>
+    </button>
+    <button data-replay aria-label="Replay build"><svg class="icon"><use href="#replay"/></svg><span>Replay</span></button>
+  </aside>
+  <dialog aria-labelledby="detail-title" data-lenis-prevent>
+    <button class="close circle" aria-label="Close project"><svg class="icon" viewBox="0 0 24 24"><path d="m5 5 14 14m0-14L5 19"/></svg></button>
+    <article></article>
+  </dialog>
+</body>
+</html>
